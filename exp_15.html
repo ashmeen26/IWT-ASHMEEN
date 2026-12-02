@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: rgb(240,240,240);
+        }
+
+        header{
+            background-color: rgb(139,0,0);
+            color: rgb(255,255,255);
+            text-align: center;
+            padding: 2rem;
+            font-size: 2vw;
+        }
+
+        .container{
+            display: flex;
+            gap: 2%;
+            padding: 2%;
+        }
+
+        .news-card{
+            width: 30%;
+            background-color: rgb(255,220,220);
+            border: 2px solid rgb(200,0,0);
+            padding: 1rem;
+            border-radius: 10px;
+        }
+
+        .news-card h2{
+            color: rgb(0,0,0);
+            margin-bottom: 10px;
+        }
+
+        .news-card p{
+            color: rgb(60,60,60);
+        }
+
+        footer{
+            background-color: rgb(30,30,30);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        @media (max-width:768px){
+            .container{
+                flex-wrap: wrap;
+            }
+
+            .news-card{
+                width: 48%;
+            }
+
+            header{
+                font-size: 4vw;
+            }
+        }
+
+        @media (max-width:480px){
+            .container{
+                flex-direction: column;
+            }
+
+            .news-card{
+                width: 100%;
+            }
+
+            header{
+                font-size: 6vw;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Daily News Portal
+    </header>
+
+    <div class="container">
+
+        <div class="news-card">
+            <h2>Breaking News</h2>
+            <p>Top headlines from around the world.</p>
+        </div>
+
+        <div class="news-card">
+            <h2>Technology</h2>
+            <p>Latest gadgets and innovations.</p>
+        </div>
+
+        <div class="news-card">
+            <h2>Sports</h2>
+            <p>Live scores and match updates.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Daily News Portal
+    </footer>
+
+</body>
+</html>

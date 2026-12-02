@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table code</title>
+</head>
+<body>
+      <table border="2" 
+       bgcolor="pink" 
+        height="300px" width="400px"
+         bordercolor="red"
+        cellspacing="20px"
+        cellpading="50px"> 
+
+        <!--cellspacing: space b/w diff. cells-->
+        <!--cellpading: controls the space inside the a cell -->
+        <!--bg means to change background color -->
+
+          <caption> Student details </caption>  <!--it will appear at the top outside the tables-->
+            <tr>
+                <th>Name</th>
+                <th>Roll no.</th>  <!--heading comes in th tag to bold it-->
+            </tr>
+
+            <tr>
+                <td>ashmeen</td> <!-- inside matter of the tables,  td for columns, tr for rows-->
+                <td>1084</td>
+            </tr>
+
+            <tr> 
+                <td>M</td>
+                <td>3513</td>
+            </tr>
+
+      </table>
+                 <!--another table format-->
+      <table border="2"
+      bgcolor="green"
+      height="300"
+      width="300">
+       <caption> details </caption>
+            <tr>
+                <th rowspan="2"> Name </th>
+                <th colspan="2"> Marks </th>
+
+            </tr>
+
+               <tr> 
+                   <th>WT</th>
+                   <th>ES</th>
+               </tr>
+             
+            <tr> 
+                <th> Student 1 </th>
+                <th>95</th>
+                <th>75</th>
+            </tr>   
+
+            <tr> 
+                <th>Student 2 </th>
+                <th>75</th>
+                <th>55</th>
+            </tr>
+            <br>
+            <table border="5"
+            >
+            <caption> Class Timetable(rowspan/colspan) </caption>
+               <tr bgcolor="green"> 
+                  <td > Day </td>
+                  <td> 9-10 am</td>
+                  <td> 10-11 am</td>
+                  <td>11-12 pm</td>
+               </tr>
+                
+               <tr> 
+                  <td> Monday </td>
+                  <td rowspan="2"> Mathematics </td>
+                  <td> Physics</td>
+                  <td> Chemistry </td>
+               </tr>
+
+               <tr> 
+                  <td> Tuesday </td>
+                  <td>Biology </td>
+                  <td> English </td>
+               </tr>
+               <tr> 
+                  <td> Wednesday </td>
+                  <td colspan="3"> Sports day (full session)</td>
+               </tr>
+
+        
+        
+            </table>
+
+
+      </table>
+      <!-- table body -->
+    <table border="1"
+    bgcolor="pink"
+    bordercolor="black">
+      <thead>
+        <tr> 
+            <th> Day</th>
+            <th> Venue</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td> Monday</td>
+            <td> TG</td>
+        </tr>
+        <tr> 
+            <td> Time</td>
+            <td> Pg</td>
+        </tr>
+        
+    </tbody>
+    <tfoot>
+       <tr> 
+        <td> wed</td>
+        <td> tesla</td>
+       </tr> 
+    </tfoot>
+    
+</table>
+      
+</body>
+</html>

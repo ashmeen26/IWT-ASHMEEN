@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS</title>
+</head>
+<body>
+     <!-- radio buttons- allows to select one option  -->
+      <form>
+    <!-- for in label and if in input should contain same context -->
+     <form action="/action_page.php" method="get"> ---</form>
+       <label for="fname"> First Name:</label>
+          <input type="text" id="fname" name="First Name" maxlength="10" >
+<br><br>
+       <label for="lname">Last Name:</label>  
+          <input type="text" id="lname" name="Last name">
+    
+      </form>
+<br>
+<form>
+    <label>Password:</label>
+      <input type="password" maxlength="8">
+    <label>User Email Id:</label>
+       <input type="text" maxlength="20">
+</form>
+<br>
+<form> <!--to add description box-->
+     <textarea rows="10" cols="60" name="description">Enter here</textarea>
+<br>
+<input type="button" value="ok"> <!--to add button-->
+<br>
+<input type="checkbox" name="checkbox" value="C++">C++ <br>
+<input type="checkbox" name="checkbox" value="Java">Java <br>
+<input type="checkbox" name="checkbox" value="C#">C#  <br>
+<!-- dropdown list -->
+  <br> <select>
+      <option>CU</option>
+      <option>CGC</option>
+      <option selected>Chitkara</option>
+      <option>Amity</option>
+   </select> <br>
+</form>
+ <br><input type="radio" Value="C++">C++
+<!-- to upload file -->
+ <form>
+ <br>    <input type="file"> 
+ <br>    <input type="reset" name="reset" value="reset">
+ </form>
+
+ <!-- Buttons -->
+ 
+ <input type="image"  name="imagebutton" src="Beautiful-Flowers.jpg.webp">
+ <br>
+  <!-- to add date -->
+ <input type="date">
+  <!-- add time -->
+ <input type="time">
+ <!-- to add slider...if we bot write value it will cover 50 % by default --> <br>
+  <input type="range" value="30">
+  <input type="submit">
+   
+  <!--if you want ki koi feild par fill karna compulsory hai  -->
+   <!-- we use required attribute -->
+<br>
+ Email:<input type="email" required>
+<br>
+<!-- readonly: only to read, can be used anywhere in the code same as required  -->
+
+
+
+</body>
+</html>

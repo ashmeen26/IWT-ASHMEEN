@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: rgb(255, 240, 245);
+            text-align: center;
+            margin: 0;
+        }
+
+        h1{
+            color: rgb(199, 21, 133);
+        }
+
+        .menu{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .item{
+            width: 220px;
+            padding: 20px;
+            background-color: rgb(255, 228, 235);
+            border: 2px solid rgb(255, 182, 193);
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(219, 112, 147, 0.3);
+        }
+
+        .item h3{
+            color: rgb(199, 21, 133);
+            margin-top: 0;
+        }
+
+        .item p{
+            color: rgb(139, 0, 70);
+        }
+
+        .price{
+            font-size: 22px;
+            font-weight: bold;
+            color: rgb(255, 20, 147);
+        }
+
+        .item:hover{
+            background-color: rgb(255, 192, 203);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Food Menu</h1>
+
+    <div class="menu">
+        
+        <div class="item">
+            <h3>Pizza</h3>
+            <p>Cheesy Veg Pizza</p>
+            <p class="price">₹299</p>
+        </div>
+
+        <div class="item">
+            <h3>Burger</h3>
+            <p>Crispy Veg Burger</p>
+            <p class="price">₹149</p>
+        </div>
+
+        <div class="item">
+            <h3>Pasta</h3>
+            <p>White Sauce Pasta</p>
+            <p class="price">₹199</p>
+        </div>
+
+        <div class="item">
+            <h3>Sandwich</h3>
+            <p>Grilled Sandwich</p>
+            <p class="price">₹129</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

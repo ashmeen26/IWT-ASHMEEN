@@ -1,0 +1,94 @@
+<!-- Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other aropriate attributes -->
+ <!-- student_register_validated.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Student Registration</title>
+</head>
+<body>
+  <h2>College Student Registration Form</h2>
+  <form action="output.html" method="get">
+    <!-- Text fields -->
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname" 
+    required pattern="[A-Za-z]{3,15}" title="Only letters, 3-15 characters"
+    placeholder="Ashmeen">
+<br><br>
+
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lname" 
+    required pattern="[A-Za-z]{2,30}" title="Only letters, 2-30 characters"
+    placeholder="Kaur">
+<br><br>
+
+    <!-- Email field -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" 
+    required maxlength="50" 
+    placeholder="example@college.edu">
+<br><br>
+
+    <!-- Password field -->
+    <label for="password">Create Password:</label>
+       <input type="password" id="password" name="password" 
+            required minlength="6" maxlength="15"
+           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,15}"
+           title="7-10 characters, include uppercase, lowercase, and a number">
+<br><br>
+
+    <!-- Age field -->
+       <label for="age">Age:</label>
+    <input type="number" id="age" name="age" min="16" max="60" required placeholder="18">
+<br><br>
+    <!-- Radio buttons -->
+    <label>Gender:</label>
+<br>
+    <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="male">Male</label>
+<br>
+    <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+<br>
+    <input type="radio" id="no gender" name="no gender" value="no gender">
+        <label for="no gender">NO gender</label>
+<br><br>
+
+    <!-- Checkboxes -->
+    <label>Interests:</label><br>
+    <input type="checkbox" id="sports" name="interest" value="Sports">
+        <label for="sports">Sports</label>
+<br>
+    <input type="checkbox" id="music" name="interest" value="Music">
+        <label for="music">Music</label>
+<br>
+    <input type="checkbox" id="reading" name="interest" value="Reading">
+        <label for="reading">Reading</label>
+<br>
+    <input type="checkbox" id="art" name="interest" value="ART & CRAFT">
+        <label for="art">ART & CRAFT</label>
+
+<br><br>
+
+    <!-- Dropdown list -->
+    <label for="course">Select Course:</label>
+    <select id="course" name="course" required>
+      <option value="">--Select--</option>
+      <option value="BSc">B.Sc</option>
+      <option value="BA">B.A</option>
+      <option value="BCom">B.Com</option>
+      <option value="BTech">B.Tech</option>
+    </select>
+<br><br>
+
+    <!-- Text area -->
+    <label for="address">Address:</label><br>
+    <textarea id="address" name="address" rows="4" cols="40" required minlength="10" maxlength="200"
+              placeholder="Enter your full address"></textarea>
+<br><br>
+    <!-- Buttons -->
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+  </form>
+</body>
+</html>
