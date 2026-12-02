@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+      /* div{ */
+        /* height: 100px; */
+        /* width: 100px; */
+        /* background-color: skyblue; */
+        /* border: 2px solid blue; */
+        /* animation-name: animation1; */
+        /* animation-duration: 10s; */
+        /* animation-delay: 3s; */
+
+         /* animation-timing-function: linear;  */
+
+         /*animation-iteration-count: 5;*//* how many number fo times  it repeat */
+
+        /* animation-direction: reverse; it will move in oposite direction */
+
+         /*animation-direction: alternate-reverse;*/ /* move left to right */
+
+        /* short hand property */
+       /* animation: animation1 10s liner 2s alternate-reverse;*/ /* name duration timing-function  delay direction iteration-count 
+        name and timing-funtion is must rest are optional*/
+
+
+      
+
+      /* } */
+      @keyframes animation1{ 
+        from{
+            background-color: rgb(13, 75, 99);
+            tranform: translateX(0px);
+             transform: translateY(0px); 
+        }
+        to{
+            background-color: rgb(225, 125, 145);
+            transform: translateX(400px);
+             /* transform: translateY(400px); */
+        }
+      } 
+      .animation2 {
+
+         @keyframes animation2{
+            0%{
+                 background-color: lightcoral;
+            }
+            30%{
+                 background-color: lightgreen;
+            }
+            70%{
+                 background-color: lightslategrey;
+            }
+            100%{
+                  background-color: dodgerblue;
+            }
+          }
+      }
+
+    </style>
+</head>
+<body>
+    <div> animation-1</div>
+
+    <div class="animation2"> animation 2</div>
+</body>
+</html>

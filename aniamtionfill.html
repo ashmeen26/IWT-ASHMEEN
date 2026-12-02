@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+          div{
+            height: 100px;
+            width: 100px;
+            background-color: deepskyblue;
+            border: 2px solid pink;
+
+            animation-name: animation_f;
+            animation-duration: 10s;
+
+            /* animation-fill-mode: forwards; */
+            animation-fill-mode: backward;
+
+        
+          }
+
+         @keyframes animation_f{ 
+        from{
+            background-color: rgb(13, 75, 99);
+            tranform: translateX(0px);
+              
+        }
+        to{
+            background-color: rgb(225, 125, 145);
+            transform: translateX(400px);
+            
+        }
+    }
+
+    </style>
+</head>
+<body>
+    <div>box</div>
+</body>
+</html>

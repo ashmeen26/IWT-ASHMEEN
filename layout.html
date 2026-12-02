@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .flex-container{
+            
+            background-color: rgb(169, 17, 43);
+            border:2px solid hotpink;
+            display:flex;
+            /* flex-direction: row-reverse; */
+            /* flex-direction: column-reverse; */
+            /* justify-content: center; */
+            /* display: inline-flex; */
+            /* display:block; */
+            /* display: inline-block; */
+            /* flex-wrap: wrap; */
+          /*flex-flow: row-reverse wrap ;*/ /*we can write wrap-reverse*//* this is short hand property of flex-direction and flex-wrap*/
+            width:400px;
+
+        }
+
+   
+        .flex-item{
+            background-color:hotpink;
+            border:2px solid orangered;
+            width:100px;
+            height: 100px;
+        }
+        .m{
+            background-color: aqua;
+            display: flex;
+        }
+        .a{
+            background-color: cornflowerblue;
+            border: 2px solid blueviolet;
+           height:100px;
+           width:100px;
+          
+        }
+        .b{flex-grow: 4;}
+        .c{flex-grow:4 ;}
+        .e{flex-shrink: 6;}
+
+        .parent{
+            display:flex;
+        }
+        .red{
+            background-color: orangered;
+            display:flex;
+            flex-direction: column;
+        }
+        .green{
+            background-color: yellowgreen;
+        }
+        .blue{
+            background-color: steelblue;
+        }
+        .parent div{
+            font-size:5vw;
+            padding: .5em;
+            color: white;
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="flex-container">
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+         <div class="flex-item">4</div>
+         <div class="flex-item">5</div>
+         <div class="flex-item">6</div>
+         <div class="flex b">7</div>
+    </div>
+    <br>
+    <div class="m">
+    <div class="a b">two</div>
+    <div class="a c">three</div>
+    <div class="a d">four</div>
+    <div class="a e">five</div>
+    <div class="a f">f</div>
+    </div>
+    <br>
+           <div class="parent">
+                <div class="red">1
+                <div class="green"> 1a</div>
+                <div class="blue">1 b</div>
+                </div>
+                <div class="green">2</div>
+                <div class="blue">3</div>
+           </div>
+   
+</body>
+</html>

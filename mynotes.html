@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css</title>
+    <style>
+        h1{
+            color: rgb(144, 57, 57);
+            text-align: center ;
+            font-size: 42px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        p{
+            color: indigo;
+            text-align: left;
+            font-family: geneva;
+            font-size: 20px;
+        }
+        button{
+            color:rgb(231, 13, 108);
+            background-color: rgb(247, 251, 44);
+        }
+        /* body{ */
+            /* background-color: rgb(255, 200, 255); */
+        /* } */
+        #myid{
+            color:deeppink;
+        }
+        .myclass{
+            color:darkred;
+        }
+        #decor{
+            color:rgb(250, 4, 86);
+            /* text-decoration: line-through; */
+            /* text-decoration: underline; */
+            text-decoration: overline;
+        }
+        a{
+            color:rgb(106, 50, 59);
+           
+            text-decoration:  red wavy underline;
+        }
+        h1{
+            color:rgb(84, 2, 33);
+            text-align: center;
+            font-weight: bolder;
+            font-family: arial;
+
+        }
+        .boxmodel{
+             background-color: rgb(111, 197, 111);
+             color:rgb(1, 58, 1);
+
+             height: 50px;
+             width: 200px;
+
+             border-width: 5px;
+             border-style: solid;
+             border-color:rgb(66, 98, 15);
+
+             padding:2px;
+
+             border-radius: 30px;
+
+             margin-top:50px;
+             margin-left:50px;
+             margin-bottom: 30px;
+            margin-right: 20px;
+        }
+        .border{
+            height:100px;
+            width:100px;
+            border: 4px dashed rgb(216, 112, 188);
+            text-align: center;
+            border-radius: 50px;
+            background-color: rgb(247, 247, 154);
+          
+        }
+
+        #box{
+            height: 200px;
+            width: 200px;
+            background-color: sienna;
+            margin: 25px;
+            padding: 25px;
+            /* display: inline; */
+            display:inline-block;
+        }
+        .alphachannel{
+            height: 100px;
+            width: 200px;
+            background-color:rgba(255, 182,193,0.5);
+            padding: 20px;
+            margin: 20px;
+        }
+          #a{
+            height: 100px;
+            width: 5em;
+            background-color: green;
+           
+            font-size: 10px;
+          }
+          #b{
+            height: 50px;
+            /* width:50px; */
+            /* width: 30%; */
+
+            background-color: yellow;
+            
+            margin-left: 10%;
+            font-size: 2em; /*2em means 2 times of parent's font size i.e 2* 10=20px */
+            width: 5em; /* 20 * 5 = 100px means 5 times of font size */
+          }
+        .display{
+            background-color: pink;
+            display: inline;
+        }
+        #display{
+            background-color: aquamarine;
+            color:rgb(216, 112, 188);
+            display: block;
+        }
+    </style>
+   
+</head>
+<body>
+    <h1 style="color:rgb(89, 11, 161)">Inline styling</h1>
+    <h1>Hello From Apna College !!</h1>
+
+<!-- color property -->
+  <p>to set the color</p>
+  <button>click</button>
+<!-- color system: rgb, red green blue ; range is 0 to 255-->
+    <p> types of selector: 1. universal selector- *{} 
+    2. element selector- h1{}
+    3. id selector - #myid{}
+    4. class selector - .myclass{}  </p>
+    <p id="myid">this is id selector.....</p>
+
+<!-- class selector: to give same property to multiple elements -->
+    
+    <h2 class="myclass">This is Class Selector</h2>
+       <p class="myclass">Class selector syntax: .myclass{}</p>
+<!-- text-decoration: overline/ underline/ line-through-->
+   <p id="decor">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid, facilis!</p>
+   <a href="https://www.google.com">link for google</a>
+<!-- font-weight: light/ bold/ bolder/normal -->
+   <h1>Ashmeen Kaur</h1>
+  
+<!--BOX MODELING-->
+    <div class="boxmodel">Box Modelling</div>
+<hr>
+     <div class="border">for border radius</div>
+<br><br>
+     <div id="box">for box Modelling;
+        diplay inline ke liye top or bottom par margin nahi lagta nor we can set height and width so for that we use inline-block
+     </div>
+<br><br>
+<!-- alpha channel -->
+ <div class="alphachannel">what is RGBA red| green| blue| alpha for opacity of the color.....</div>
+hello
+   <div id="a"> box-number-1
+      <div id="b">child of div id 'a'</div>
+   </div>
+
+<!-- display property: inline/ block/ inline-block/ none -->
+   <div class="display">for display property</div>
+   <button id="display">click me</button>
+
+<!-- Z-INDEX: overlap; low values - lower; higher values- upper -->
+
+</body>
+</html>

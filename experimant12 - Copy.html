@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile - CSS Selectors</title>
+
+<style>
+
+/* Inheritance */
+body{
+    font-family: 'Segoe UI', sans-serif;
+    color: rgb(78, 78, 221);
+    background: linear-gradient(135deg,rgb(203, 215, 220),rgb(202, 209, 211));
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    margin:0;
+}
+
+/* Main Card */
+.container{
+    width:600px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Element Selector */
+h1{
+    text-align:center;
+    color:white;
+    margin:0;
+    padding:20px;
+    background:rgb(11, 11, 63);
+}
+
+.profile{
+    text-align:center;
+    padding:20px;
+}
+
+/* Class Selector */
+.info{
+    margin:15px;
+    padding:15px;
+    background:beige;
+    border: 5px solid rgb(107, 182, 211);
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.info:hover{
+    transform:translateY(-3px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ID Selector */
+#studentName{
+    color:rgb(204, 55, 80);
+    font-size:32px;
+    margin:10px 0;
+}
+
+/* Attribute Selector */
+input[type="text"]{
+    width:90%;
+    padding:10px;
+    border:2px solid rgb(107, 182, 211);
+    border-radius:8px;
+    font-size:15px;
+}
+
+/* Combined Selector */
+div.info p{
+    color:rgb(157, 42, 157);
+    font-weight:600;
+}
+
+/* Specificity */
+p{
+    color:black;
+}
+
+.special{
+    color:rgb(229, 156, 20);
+}
+
+#unique{
+    color: rgb(22, 149, 22);
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* Profile Image */
+img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:4px solid rgb(107, 182, 211);
+}
+
+h3{
+    color:rgb(19, 19, 166);
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Profile Webpage</h1>
+
+    <div class="profile">
+        <img src="profile_pic.jpeg" alt="Student Photo">
+
+        <h2 id="studentName">Ashmeen Kaur</h2>
+
+        <p>B.E COMPUTER SCIENCE | STUDENT | CHITKARA UNIVERSITY</p>
+    </div>
+
+    <div class="info">
+        <h3>Student  University Details</h3>
+
+        <p>Roll No: 2610991084</p>
+        <p>Course: Computer Science Engineering</p>
+        <p>Semester: 1st</p>
+        <p>Email: ashmeen.bescse@chitkara.edu.in</p>
+    </div>
+
+
+
+    <div class="info">
+        <h3>Personal Details</h3>
+
+        <p>I have done 10<sup>th</sup> from DAV Public School</p>
+
+        <p class="special">
+            I got 90% in ICSE Board.
+        </p>
+
+        <p id="unique" class="special">
+            I was House captain of red house.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>

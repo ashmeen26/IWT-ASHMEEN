@@ -1,0 +1,56 @@
+<!-- A college wants to collect student information through an college online register portal. Create an HTML5 form using text feilds, password feild, radio buttons, checkboxes, dropdownlist, text area and buttons.. -->
+<!-- student_register.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Student Registration</title>
+</head>
+<body>
+  <h2>College Student Registration Form</h2>
+  <form  method="get">
+    
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname" required>
+<br><br>
+
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lname" required>
+<br><br>
+<!-- Password field -->
+    <label for="password">Create Password:</label>
+    <input type="password" id="password" name="password" required>
+<br><br>
+    <label>Gender:</label>
+    <input type="radio" id="male" name="gender" value="Male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female">Female</label>
+<br><br>
+<!-- Checkboxes -->
+    <label>Interests:</label><br>
+    <input type="checkbox" id="sports" name="interest" value="Sports">
+    <label for="sports">Sports</label><br>
+    <input type="checkbox" id="music" name="interest" value="Music">
+    <label for="music">Music</label><br>
+    <input type="checkbox" id="reading" name="interest" value="Reading">
+    <label for="reading">Reading</label>
+<br><br>
+<!-- Dropdown list -->
+    <label for="course">Select Course:</label>
+    <select id="course" name="course">
+      <option value="BSc">B.Sc</option>
+      <option value="BA">B.A</option>
+      <option value="BCom">B.Com</option>
+      <option value="BBA">B.B.A</option>
+      <option value="BTech" selected>B.Tech</option>
+    </select>
+<br><br>
+    <label for="address">Address:</label><br>
+    <textarea id="address" name="address" rows="6" cols="30"></textarea>
+<br><br>
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+  </form>
+</body>
+</html>

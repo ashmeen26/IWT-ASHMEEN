@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Juice Shop</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: rgb(255,245,200);
+            text-align: center;
+        }
+
+        h1{
+            color: rgb(255,140,0);
+        }
+
+        .card{
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: rgb(240, 195, 139);
+            border: 2px solid rgb(136, 90, 4);
+            border-radius: 10px;
+        }
+
+        .card::before{
+            content: "'..'";
+            font-size: 24px;
+        }
+
+        .card::after{
+            content: " ★ Fresh";
+            color: rgb(255,140,0);
+            font-weight: bold;
+        }
+
+        button{
+            background-color: rgb(255,190,80);
+            color: rgb(120,60,0);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: rgb(255,165,0);
+        }
+
+        button:active{
+            background-color: rgb(230,120,0);
+        }
+
+        p{
+            color: rgb(120,60,0);
+        }
+
+        p::first-letter{
+            font-size: 30px;
+            color: rgb(255,140,0);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Juice Shop</h1>
+
+    <div class="card">
+        <h2>Mango Juice</h2>
+        <p>Fresh and healthy mango juice for everyone.</p>
+        <button>Order Now</button>
+    </div>
+
+</body>
+</html>

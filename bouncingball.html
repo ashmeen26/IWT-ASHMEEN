@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       div{
+        height:200px;
+        width: 200px;
+        border-radius: 50%;
+        background-color: darkred;
+        animation-name: ball;
+        animation-duration: 5s;
+        
+       }
+
+       @keyframes ball{
+        0%{
+            position: relative;
+
+            top: 0px;
+
+            left: 0px;
+        }
+        20%{
+            position: relative;
+            top: 500px;
+            left: 200px; 
+        }
+        40%{
+            position: relative;
+            top: 0px;
+            left: 400px;
+        }
+        60%{
+            position: relative;
+            top: 500px;
+            left: 600px;
+        }
+        80%{
+            position: relative;
+            top: 0px;
+            left: 800px;
+        }
+        100%{
+            position: relative;
+            top: 250px;
+            left: 500px;
+        }
+
+       }
+
+    </style>
+</head>
+<body>
+     <div></div>
+</body>
+</html>
